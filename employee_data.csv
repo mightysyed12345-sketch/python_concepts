@@ -1,0 +1,13 @@
+employee_id,name,department,age,salary,joining_date,performance_rating
+101,Aarav Sharma,Engineering,29,85000,2021-03-15,4.5
+102,Diya Patel,Marketing,34,72000,2019-07-22,4.2
+103,Noah Williams,Sales,27,64000,2022-01-10,3.8
+104,Meera Iyer,Human Resources,31,68000,2020-11-02,4.6
+105,Ethan Chen,Engineering,38,112000,2017-05-18,4.7
+106,Zara Khan,Finance,26,61000,2023-02-06,4.1
+107,Liam Garcia,Sales,42,93000,2015-09-14,4.0
+108,Ananya Rao,Marketing,30,76000,2020-04-27,4.4
+109,Oliver Brown,Engineering,33,98000,2018-12-03,3.9
+110,Sofia Martinez,Finance,36,88000,2016-08-29,4.3
+111,Arjun Nair,Human Resources,28,59000,2022-06-13,4.2
+112,Emma Wilson,Sales,32,81000,2019-10-07,4.5
